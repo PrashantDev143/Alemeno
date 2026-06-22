@@ -1,0 +1,59 @@
+# Python virtual environments
+venv/
+venv310/
+.venv/
+env/
+ENV/
+**/venv/
+**/venv310/
+**/.venv/
+
+# Node.js
+node_modules/
+**/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+htmlcov/
